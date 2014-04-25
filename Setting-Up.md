@@ -29,7 +29,7 @@ This setting allows you to setup default folder for all connections. In this fol
 If folder doesn't exists, it'll be created automatically. **This setting is required**.
 
 ## Folder For Settings
-This setting allows you to setup path to folder where all your settings will be stored **including passwords**. You can setup path local Google Drive (or another cloud service) folder for synchronization. 
+This setting allows you to setup path to folder where all your settings will be stored **including connections' passwords**. You can setup path local Google Drive (or another cloud service) folder for synchronization. 
 
 **This setting is required**.
 
