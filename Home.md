@@ -20,4 +20,4 @@ Currently extension supports only upload-on-save feature. There's no upload queu
 # How To
 * [Setting Up](https://github.com/Equals182/eqFTP/wiki/Setting-Up#Start)
 * [Adding New Connections or Edit Existent](https://github.com/Equals182/eqFTP/wiki/Adding-and-Editing-Connections#basic)
-* [Working With Extension](https://github.com/Equals182/eqFTP/wiki/Connecting,-Exploring,-Downloading,-Uploading)
+* [Working With Extension](https://github.com/Equals182/eqFTP/wiki/Working-With-Extension)
