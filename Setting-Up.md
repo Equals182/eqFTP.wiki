@@ -19,6 +19,8 @@ On main settings screen you'll see:
 * 'Don't Open Projects After Download' checkbox
 * 'Store Passwords Safely' checkbox
 
+If you clicked on connection in list and want to get back to main settings -- click little gear icon near 'Saved FTP Connections' on top of connections list.
+
 ## Folder For Projects
 This setting allows you to setup default folder for all connections. In this folder a new folder will be created for each connection with name of this connection.
 
