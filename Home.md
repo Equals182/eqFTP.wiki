@@ -7,7 +7,7 @@ Currently extension supports only upload-on-save feature. There's no upload queu
 * Uploading on save
 * Connections management
 * Remote server exploring with file tree
-* Safely storing settings and passwords with AES-256
+* [Safely storing settings and passwords with AES-256](https://github.com/Equals182/eqFTP/wiki/Setting-Up#store-passwords-safely)
 
 # Installation
 1. Open Brackets
