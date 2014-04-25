@@ -5,7 +5,7 @@ Right after installation you'll see new icon on toolbar:
 
 This icon opens window where file tree will appear.
 
-Click **Connection Settings **button and Manager will be opened.
+Click **Connection Settings** button and Manager will be opened.
 
 ![](https://pp.vk.me/c617924/v617924212/797b/57wxkuIfZyI.jpg)
 
