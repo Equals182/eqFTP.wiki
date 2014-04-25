@@ -14,3 +14,9 @@ Just doubleclick on file and it'll be downloaded and opened.
 Save file and if it's relate to connection (e.g. this file was downloaded from server) it will be uploaded.
 
 Read more about [global settings](https://github.com/Equals182/eqFTP/wiki/Setting-Up#Start) and [settings for connections](https://github.com/Equals182/eqFTP/wiki/Adding-and-Editing-Connections#basic) to learn some tricks.
+
+# Bottom Controls
+From left to right:
+* Connection Trigger -- allows user to connect or disconnect to current server
+* Refresh -- allows user to refresh whole file tree (without re-opening subdirectories)
+* Reload Settings and Re-Enter Password -- I guess name speaks for itself.
