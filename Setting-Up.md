@@ -21,6 +21,8 @@ On main settings screen you'll see:
 
 If you clicked on connection in list and want to get back to main settings -- click little gear icon near 'Saved FTP Connections' on top of connections list.
 
+When you're done edditing -- click **Apply** button and then **Cancel**.
+
 ## Folder For Projects
 This setting allows you to setup default folder for all connections. In this folder a new folder will be created for each connection with name of this connection.
 
