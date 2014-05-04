@@ -8,6 +8,7 @@ Currently extension supports only upload-on-save feature. There's no upload queu
 * [Connections management](https://github.com/Equals182/eqFTP/wiki/Adding-and-Editing-Connections#basic)
 * Remote server exploring with file tree
 * [Safely storing settings and passwords with AES-256](https://github.com/Equals182/eqFTP/wiki/Setting-Up#store-passwords-safely)
+* [Queueing](https://github.com/Equals182/eqFTP/wiki/1.4.-Queueing)
 
 # Installation
 1. Open Brackets
@@ -21,3 +22,4 @@ Currently extension supports only upload-on-save feature. There's no upload queu
 * [Setting Up](https://github.com/Equals182/eqFTP/wiki/Setting-Up#Start)
 * [Adding New Connections or Edit Existent](https://github.com/Equals182/eqFTP/wiki/Adding-and-Editing-Connections#basic)
 * [Working With Extension](https://github.com/Equals182/eqFTP/wiki/Working-With-Extension)
+* [Queueing](https://github.com/Equals182/eqFTP/wiki/1.4.-Queueing)
