@@ -23,6 +23,8 @@ If you clicked on connection in list and want to get back to main settings -- cl
 
 When you're done edditing -- click **Apply** button and then **Cancel**.
 
+I also recommend you to save your __encrypted__ settings file on cloud service with version control (e.g. Google Drive) so you could restore your settings in future if something goes wrong.
+
 ## Folder For Projects
 This setting allows you to setup default folder for all connections. In this folder a new folder will be created for each connection with name of this connection.
 
