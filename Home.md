@@ -5,9 +5,9 @@ Currently extension supports only upload-on-save feature. There's no upload queu
 # Features
 * Downloading
 * Uploading on save
-* [Connections management](https://github.com/Equals182/eqFTP/wiki/Adding-and-Editing-Connections#basic)
+* [Connections management](https://github.com/Equals182/eqFTP/wiki/1.2.-Adding-and-Editing-Connections#basic)
 * Remote server exploring with file tree
-* [Safely storing settings and passwords with AES-256](https://github.com/Equals182/eqFTP/wiki/Setting-Up#store-passwords-safely)
+* [Safely storing settings and passwords with AES-256](https://github.com/Equals182/eqFTP/wiki/1.1.-Setting-Up#store-passwords-safely)
 * [Queueing](https://github.com/Equals182/eqFTP/wiki/1.4.-Queueing)
 
 # Installation
@@ -19,7 +19,7 @@ Currently extension supports only upload-on-save feature. There's no upload queu
 > https://github.com/Equals182/eqFTP/
 
 # How To
-* [Setting Up](https://github.com/Equals182/eqFTP/wiki/Setting-Up#Start)
-* [Adding New Connections or Edit Existent](https://github.com/Equals182/eqFTP/wiki/Adding-and-Editing-Connections#basic)
-* [Working With Extension](https://github.com/Equals182/eqFTP/wiki/Working-With-Extension)
+* [Setting Up](https://github.com/Equals182/eqFTP/wiki/1.1.-Setting-Up#Start)
+* [Adding New Connections or Editing Existent](https://github.com/Equals182/eqFTP/wiki/1.2.-Adding-and-Editing-Connections#basic)
+* [Working With Extension](https://github.com/Equals182/eqFTP/wiki/1.3.-Working-With-Extension)
 * [Queueing](https://github.com/Equals182/eqFTP/wiki/1.4.-Queueing)
