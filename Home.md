@@ -3,7 +3,7 @@ This extension adds basic FTP support in Brackets code editor. You will be able 
 
 # Features
 * Downloading
-* Uploading on save
+* Uploading
 * [Connections management](https://github.com/Equals182/eqFTP/wiki/1.2.-Adding-and-Editing-Connections#basic)
 * Remote server exploring with file tree
 * [Safely storing settings and passwords with AES-256](https://github.com/Equals182/eqFTP/wiki/1.1.-Setting-Up#store-passwords-safely)
