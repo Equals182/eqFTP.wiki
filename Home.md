@@ -1,6 +1,5 @@
 # What Is This
 This extension adds basic FTP support in Brackets code editor. You will be able to download and upload files on remote server.
-Currently extension supports only upload-on-save feature. There's no upload queue yet.
 
 # Features
 * Downloading
